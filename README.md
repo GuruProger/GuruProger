@@ -12,12 +12,17 @@
 - 🏅 **Finalist** of the **[“Idea. Code. Release” Hackathon](https://www.хакатоны.рус/tpost/fo8nrxn641-ideya-kod-reliz)**
 ## <h2 align="center">📊 GitHub Stats</h2>
 
-<p align="center">  
-<img src="https://github-readme-stats.vercel.app/api?username=GuruProger&theme=tokyonight&include_all_commits=true&count_private=true"/>  </p>
-<p align="center">  
-<img src="https://github-readme-streak-stats.herokuapp.com?user=GuruProger&theme=black-ice">   </p>
-<p align="center">  
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GuruProger&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&hide_border=true&layout=compact"/>   </p>
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=GuruProger&theme=tokyonight&include_all_commits=true&count_private=true"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=GuruProger&theme=black-ice"/>
+</p>
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=GuruProger&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact"/>
+</p>
 
 ## <h2 align="center">🌱 Contribution Graph</h2>
   
