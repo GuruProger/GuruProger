@@ -7,7 +7,7 @@
   
 - 🥈 **2nd Place Winner** of the **[“Vnedreid” Hackathon](https://www.хакатоны.рус/tpost/0kblp5ouv1-vnedreid)**
 
-- 🏅 **Finalist** of the **[“AiChallange”](https://aiijc.com/ru/)**
+- 🏅 **Finalist** of the **[“AiChallenge”](https://aiijc.com/ru/)**
 
 - 🏅 **Finalist** of the **[“Idea. Code. Release” Hackathon](https://www.хакатоны.рус/tpost/fo8nrxn641-ideya-kod-reliz)**
 ## <h2 align="center">📊 GitHub Stats</h2>
@@ -23,7 +23,3 @@
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=GuruProger&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact"/>
 </p>
-
-## <h2 align="center">🌱 Contribution Graph</h2>
-  
-![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=GuruProger&theme=github-compact)
