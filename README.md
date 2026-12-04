@@ -2,14 +2,15 @@
 ![Header](assets/header.gif)
 
 ## <h2 align="center"> 🏆 Achievements</h2>  
+|     🏅 Place     | 🚀 Event                                                                                                                                                  | 💡 Contribution                                                                                                                                   | 🛠️ Stack       |
+| :--------------: | :-------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------ | :-------------- |
+|    🥇 **1st**    | [**Vector2Mars**](https://github.com/Logistic-PROGression/Vector2Mars) · 2026<br><sub>24 h</sub>                                                          | Built a CV pipeline on imagery: ArUco detection, arrow-based routes, shortest path search; autonomous drone photo mission                         | Python · OpenCV |
+|    🥇 **1st**    | [**ExpoHack**](https://habr.com/ru/articles/842786/) · 2024<br><sub>RUB 400K · 10 days</sub>                                                              | Trained an ML model to reduce lead cost for Expobank, built the website backend on Flask — **1st place, RUB 200K award in 10 days**                  | Flask · ML      |
+|    🥈 **2nd**    | [**Vnedreid**](https://www.хакатоны.рус/tpost/0kblp5ouv1-vnedreid) · 2025<br><sub>Orion soft · 48 h · 300 participants</sub>                              | Built ML insights on salaries and skills from job postings + aggregator backend — **2nd out of 300 participants in 48 hours**                     | FastAPI · ML    |
+|    🥉 **3rd**    | [**International Space Games**](https://internationalgames.space/) · 2026<br><sub>Roscosmos + Ministry of Education and Science · Skolkovo · 5 days</sub> | Designed an autonomous dome changeover agent: LLM + RAG behind a fail-closed policy gate — **3rd at an international competition, Skolkovo**      | LLM · RAG       |
+| 🎖️ **Finalist** | [**AI Challenge**](https://aiijc.com/ru/) · 2024<br><sub>international AI competition · prize fund RUB 15.6M</sub>                                        | Trained a multi-label review classifier (5 categories + sentiment) on fine-tuned BERT — **finalist of a competition with a RUB 15.6M prize fund** | NLP · BERT      |
 
-- 🥇 **1st Place Winner** of the **["ExpoHack" Hackathon](https://habr.com/ru/articles/842786/)**
-  
-- 🥈 **2nd Place Winner** of the **[“Vnedreid” Hackathon](https://www.хакатоны.рус/tpost/0kblp5ouv1-vnedreid)**
 
-- 🏅 **Finalist** of the **[“AiChallenge”](https://aiijc.com/ru/)**
-
-- 🏅 **Finalist** of the **[“Idea. Code. Release” Hackathon](https://www.хакатоны.рус/tpost/fo8nrxn641-ideya-kod-reliz)**
 ## <h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
